@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Data (يجب ألا تُرفع — تُحفظ في Volume)
+users.json
+settings.json
+bots/
+.pip-cache/
+*.log
+
+# Cloudflared
+cloudflared
+age-hosting-cloudflared/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Railway
+.railway/
